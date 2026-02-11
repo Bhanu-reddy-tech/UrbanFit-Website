@@ -8,10 +8,10 @@ import "swiper/css/autoplay";
 const Home = () => {
 
   const heroImages = [
-  "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9",
-  "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+  "https://images.unsplash.com/photo-1622470953794-aa9c70b0fb9d?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+  "https://images.unsplash.com/photo-1555689502-c4b22d76c56f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8cGFudHxlbnwwfHwwfHx8MA%3D%3D",
   "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?q=80&w=627&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-  "https://images.unsplash.com/photo-1505740420928-5e560c06d30e",
+  "https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8c2hvZXxlbnwwfHwwfHx8MA%3D%3D",
 ];
 
   return (
@@ -22,12 +22,12 @@ const Home = () => {
 
         <div className="hero-text">
 
-          <h1>Power Your Life with Smart Electronics ⚡</h1>
+          <h1>Wear the Trend. Own the Moment ⌚</h1>
 
-          <p>Shop the latest mobiles, headphones, laptops, and accessories at
-             unbeatable prices.</p>
+          <p>Shop trending sportswear, casual outfits,
+             smartwatches, and footwear at the best prices.</p>
 
-          <Link to="/products" className="hero-btn">Shop Now</Link>
+          <Link to="/products" className="hero-btn">Explore Now</Link>
 
         </div>
 
@@ -52,15 +52,14 @@ const Home = () => {
       </section>
 
       <section className="categories">
-        <h2>Shop by Category</h2>
+        <h2>Discover Your Fit</h2>
 
         <div className="category-grid">
           {[
-            { name: "Mobiles", img: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9" },
-            { name: "Headphones", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBiJa15lV0JtoLwXyC5SebQXE1dpFy1x8RFw&s" },
-            { name: "Smartwatches", img: "https://m.media-amazon.com/images/I/61y2VVWcGBL._SL1500_.jpg" },
-            { name: "Televisions", img: "https://www.lg.com/content/dam/channel/wcms/in/images/tvs/c4-gallery/oled48c46la/gallery/OLED48C46LA-TV-Soundbars-right-facing-side-view-DZ-03.jpg/jcr:content/renditions/thum-1600x1062.jpeg" },
-            { name: "Speakers", img: "https://5.imimg.com/data5/SELLER/Default/2022/2/UW/SK/ZC/10164444/81tvcv9n1tl-sl1500-.jpg" },
+            { name: "T-Shirt", img: "https://sportscorner.qa/media/catalog/product/cache/79d48e83850b5fb72f5e01b7ff7455ae/D/C/DC5094_010_1_d7c4.jpg" },
+            { name: "Pants", img: "https://www.crossjeans.com/cdn/shop/files/E_195_102_cross_jeans_UD2024_1_1445x.jpg?v=1721727147" },
+            { name: "Smartwatch", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3L3VahD7pbKrTiEoqB2BFAJaUXDggVVIOZQ&s" },
+            { name: "Shoes", img: "https://imagescdn.reebok.in/img/app/product/9/921249-11559843.jpg?auto=format&w=390" }
           ].map((item, index) => (
 
             <div className="category-card" key={index}>
@@ -79,7 +78,7 @@ const Home = () => {
       </section>
 
       <section className="featured">
-        <h2>Featured Products</h2>
+        <h2>Popular Products</h2>
 
         <Swiper modules={[Autoplay]} spaceBetween={20} slidesPerView={3} loop={true}
           autoplay={{ delay: 2000 }}
@@ -93,29 +92,24 @@ const Home = () => {
         >
           {[
             {
-              name: "iPhone 15",
-              price: "₹79,999",
-              img: "https://images.unsplash.com/photo-1598327105666-5b89351aff97",
+              name: "Adidas Essentials Tee",
+              price: "₹1299",
+              img: "https://assets.adidas.com/images/w_600,f_auto,q_auto/bbe83716c9b445788164add700bb7c54_9366/Essentials_3-Stripes_Tee_Blue_HE4410_01_laydown.jpg",
             },
             {
-              name: "Sony WH-1000XM5",
-              price: "₹29,999",
-              img: "https://in.static.webuy.com/product_images/Electronics/Headphones/4548736132580B_l.jpg",
+              name: "Wrangler Regular Jeans",
+              price: "₹2799",
+              img: "https://www.crossjeans.com/cdn/shop/files/E_195_102_cross_jeans_UD2024_1_1445x.jpg?v=1721727147",
             },
             {
-              name: "Noise ColorFit Ultra 3",
+              name: "Apple Watch Series 9",
+              price: "₹39,999",
+              img: "https://www.imagineonline.store/cdn/shop/files/Apple_Watch_Series_9_LTE_45mm_Midnight_Aluminium_Midnight_Sport_Band_PDP_Image_Position-1__en-IN.jpg?v=1759734062",
+            },
+            {
+              name: "Nike Air Running Shoes",
               price: "₹5,999",
-              img: "https://assets.myntassets.com/w_360,q_50,,dpr_2,fl_progressive,f_webp/assets/images/28411118/2024/3/21/0f4dc3fd-23a7-4580-b093-b81fe3accf3e1711014804865NoiseColorFitUltra3Smartwatch-TealBlue1.jpg",
-            },
-            {
-              name: "JBL Charge 5",
-              price: "₹15,999",
-              img: "https://dukaan.b-cdn.net/700x700/webp/media/3f531e3f-3229-45af-9343-91cbff596f43.jpg",
-            },
-            {
-              name: "ASUS Zenbook 14",
-              price: "₹76999",
-              img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDemWqn38YyY5RcoIR9FfrrymrDI6ygOwTAA&s",
+              img: "https://assets.ajio.com/medias/sys_master/root/20230928/NSZz/651502ceafa4cf41f514b5a0/-473Wx593H-469547075-black-MODEL.jpg",
             }
           ].map((product, index) => (
 
@@ -138,14 +132,14 @@ const Home = () => {
 
       <section className="why-us">
 
-        <h2>Why Choose ElectroMart?</h2>
+        <h2>Why Shop With Us ?</h2>
 
         <div className="why-grid">
 
-          <div>🚚 Fast Delivery</div>
-          <div>💳 Secure Payments</div>
-          <div>⭐ Top Rated Products</div>
-          <div>📞 24/7 Support</div>
+            <div>👕 Everyday Wear</div>
+            <div>🚚 Super Fast Shipping</div>
+            <div>💳 Affordable Price</div>
+            <div>⭐ Quality You Can Trust</div>
 
         </div>
 
@@ -153,13 +147,14 @@ const Home = () => {
 
       <section className="cta">
 
-        <h2>Ready to Upgrade Your Gadgets?</h2>
-        <Link to="/products" className="cta-btn">Explore Products</Link>
+        <h2>Find Your Perfect Fit Today</h2>
+        <Link to="/products" className="cta-btn">Shop Now</Link>
 
       </section>
 
     </div>
   );
+  
 };
 
 export default Home;

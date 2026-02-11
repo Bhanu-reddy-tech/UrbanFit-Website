@@ -1,12 +1,12 @@
 import { useParams } from "react-router-dom";
-import electronicsData from "../../data/electronicsData";
+import Data from "../../data/Data";
 import "../../styles/productDetails.css";
 
 const ProductDetails = () => {
 
   const { id } = useParams();
   
-  const product = electronicsData.find((p) => p.id == id);
+  const product = Data.find((p) => p.id == id);
 
   if (!product) return <h2>Product not found</h2>;
 

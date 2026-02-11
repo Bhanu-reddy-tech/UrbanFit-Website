@@ -1,50 +1,64 @@
 .cart-page {
   min-height: 100vh;
-  padding: 40px 20px;
-  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  padding: 50px 20px;
+  background: #0b0f14;
   color: #fff;
   font-family: "Poppins", sans-serif;
 }
 
 .cart-page h2 {
   text-align: center;
-  margin-bottom: 30px;
+  margin-bottom: 40px;
+  font-size: 2rem;
+  font-weight: 700;
 }
 
 .cart-empty {
   text-align: center;
+  color: #a0a0a0;
+  font-size: 1rem;
 }
 
 .cart-item {
   display: flex;
   align-items: center;
   gap: 20px;
-  background: rgba(255, 255, 255, 0.2);
-  backdrop-filter: blur(10px);
-  border-radius: 20px;
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  padding: 10px;
+  background: #141a22;
+  border-radius: 18px;
+  border: 1px solid #1f2a36;
+  padding: 15px;
   margin-bottom: 20px;
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+  transition: 0.3s ease;
+}
+
+.cart-item:hover {
+  box-shadow: 0 15px 35px rgba(0, 255, 136, 0.15);
 }
 
 .cart-item img {
   width: 150px;
   height: 150px;
-  object-fit: contain;
-  background: #fff;
-  border-radius: 20px;
-  padding: 10px;
+  object-fit: cover;
+  border-radius: 14px;
+  background: #0b0f14;
+  padding: 8px;
+}
+
+.cart-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
 .cart-info h4 {
-  font-size: 20px;
-  margin-bottom: 10px;
+  font-size: 1.2rem;
+  font-weight: 600;
 }
 
 .cart-info p {
-  font-size: 15px;
-  opacity: 0.9;
+  font-size: 0.95rem;
+  color: #a0a0a0;
 }
 
 .cart-qty {
@@ -54,24 +68,34 @@
 }
 
 .cart-qty button {
-  width: 30px;
-  height: 30px;
+  width: 32px;
+  height: 32px;
   border-radius: 50%;
   border: none;
-  background: rgba(255, 255, 255, 0.25);
-  color: #fff;
-  font-size: 15px;
+  background: #00ff88;
+  color: #000;
+  font-weight: 700;
   cursor: pointer;
+  transition: 0.3s;
+}
+
+.cart-qty button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 18px rgba(0, 255, 136, 0.3);
 }
 
 .cart-qty span {
   margin: 0 15px;
   font-weight: 600;
+  font-size: 1rem;
 }
 
 .Subtotal {
-  margin-top:10px;
+  margin-top: 10px;
+  font-weight: 600;
+  color: #00ff88;
 }
+
 .cart-total {
   margin-top: 30px;
   text-align: center;
@@ -79,30 +103,30 @@
 
 .cart-total h3 {
   margin-bottom: 20px;
+  font-size: 1.3rem;
+  font-weight: 700;
 }
 
 .checkout-btn {
-  padding: 15px 30px;
-  border-radius: 30px;
+  padding: 16px 35px;
+  border-radius: 40px;
   border: none;
-  background: linear-gradient(180deg, #33808a, #0a6d78);
-  color: #fff;
-  font-size: 20px;
+  background: #00ff88;
+  color: #000;
+  font-size: 1.1rem;
+  font-weight: 700;
   cursor: pointer;
-  transition:0.3s;
+  transition: 0.3s;
 }
 
 .checkout-btn:hover {
-  background: linear-gradient(180deg, #1f6f78, #0d6069);
-  transform: translateY(-2px);
-  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 255, 136, 0.4);
 }
 
-
 @media (max-width: 768px) {
-
   .cart-page {
-    padding: 30px 16px;
+    padding: 35px 16px;
   }
 
   .cart-item {
@@ -116,31 +140,24 @@
   }
 
   .cart-info h4 {
-    font-size: 18px;
+    font-size: 1.1rem;
   }
 
   .cart-info p {
-    font-size: 14px;
+    font-size: 0.9rem;
   }
 
   .checkout-btn {
-    font-size: 18px;
+    font-size: 1rem;
     padding: 14px 26px;
   }
 }
 
-
 @media (max-width: 480px) {
-
-  .cart-page {
-    padding: 20px 14px;
-  }
-
   .cart-item {
     flex-direction: column;
     align-items: center;
     text-align: center;
-    gap: 14px;
   }
 
   .cart-item img {
@@ -149,11 +166,11 @@
   }
 
   .cart-info h4 {
-    font-size: 17px;
+    font-size: 1rem;
   }
 
   .cart-info p {
-    font-size: 14px;
+    font-size: 0.85rem;
   }
 
   .cart-qty {
@@ -161,30 +178,28 @@
   }
 
   .cart-total h3 {
-    font-size: 18px;
+    font-size: 1.1rem;
   }
 
   .checkout-btn {
     width: 100%;
-    font-size: 17px;
+    font-size: 1rem;
     padding: 13px;
   }
 }
 
-
 @media (max-width: 360px) {
-
-  .cart-info h4 {
-    font-size: 16px;
-  }
-
   .cart-item img {
     width: 110px;
     height: 110px;
   }
 
+  .cart-info h4 {
+    font-size: 0.95rem;
+  }
+
   .checkout-btn {
-    font-size: 16px;
+    font-size: 0.95rem;
     padding: 12px;
   }
 }

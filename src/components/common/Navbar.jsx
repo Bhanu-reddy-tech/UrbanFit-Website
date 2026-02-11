@@ -11,7 +11,7 @@ const Navbar = () => {
 
     <nav className="navbar">
 
-      <h2>ElectroMart</h2>
+      <h2>UrbanFit</h2>
 
       <div className="nav-links">
 

@@ -23,11 +23,11 @@ const Checkout = () => {
 
     const options = {
 
-      key: "rzp_test_SDuFyl6IM1HePf",
+      key: "rzp_test_SERcDfux5T6kw2",
       amount: totalPrice * 100,
       currency: "INR",
-      name: "ElectroMart",
-      description: "Electronics Purchase",
+      name: "UrbanFit",
+      description: "Choose Your Fit",
 
       handler: function (response){
         setPaymentStatus("success");
@@ -35,9 +35,9 @@ const Checkout = () => {
       },
 
       prefill: {
-        name: "Vamsi Narayanam",
-        email: "vamsi@gmail.com",
-        contact: "9582908655",
+        name: "Bhanu Reddy",
+        email: "BhanuReddy@gmail.com",
+        contact: "9987655443",
       },
 
       theme: {
@@ -59,7 +59,7 @@ const Checkout = () => {
 
       <div className="payment-card">
 
-        <h2>Secure Checkout</h2>
+        <h2>Checkout</h2>
 
         {paymentStatus === "success" && (
           <div className="payment-success">
@@ -88,7 +88,7 @@ const Checkout = () => {
           </div>
 
           <div className="summary-row total">
-            <span>Total Payable</span>
+            <span>Total Price</span>
             <span>₹{totalPrice}</span>
           </div>
         </div>
@@ -102,7 +102,7 @@ const Checkout = () => {
         </button>
 
         <p className="secure-text">
-          🔒 100% Secure Payments powered by Razorpay
+          🔒 Razorpay-Powered Secure Checkout
         </p>
 
       </div>

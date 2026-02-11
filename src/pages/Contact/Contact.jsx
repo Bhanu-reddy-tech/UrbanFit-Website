@@ -32,7 +32,7 @@ const Contact = () => {
       <div className="contact-card">
         <h2>Contact Us</h2>
         <p className="contact-subtitle">
-          Have any problem? We’d love to hear from you!
+          We’re here to support you—get in touch
         </p>
 
         {status === "success" && (
@@ -60,9 +60,9 @@ const Contact = () => {
         <div className="contact-info">
 
           <h3>Other Ways To Reach Us</h3>
-          <p>📍 Address: Electro Street, Hulimavu, Bangalore</p>
-          <p>📞 Phone: +91 9582908655</p>
-          <p>✉️ Email: support@electromart.com</p>
+          <p>📍 Address: UrbanFit, Bangalore</p>
+          <p>📞 Phone: +91 9987655443</p>
+          <p>✉️ Email: UrbanFit@gmail.com</p>
 
         </div>
 

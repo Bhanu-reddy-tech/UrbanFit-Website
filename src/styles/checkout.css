@@ -1,7 +1,10 @@
-html,body {
+html, body {
   width: 100%;
   overflow-x: hidden;
-  overflow-y: auto; 
+  overflow-y: auto;
+  font-family: "Poppins", sans-serif;
+  background: #0b0f14;
+  color: #fff;
 }
 
 .payment-page {
@@ -9,29 +12,33 @@ html,body {
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 40px 20px;
-  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
-  font-family: "Poppins", sans-serif;
+  padding: 50px 20px;
 }
 
 .payment-card {
   width: 100%;
   max-width: 500px;
-  padding: 40px 20px;
-  border-radius: 30px;
-  background: rgba(255, 255, 255, 0.15);
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
-  color: #fff;
+  padding: 40px 25px;
+  border-radius: 20px;
+  background: #141a22;
+  border: 1px solid #1f2a36;
+  box-shadow: 0 15px 35px rgba(0, 255, 136, 0.1);
+  transition: 0.3s ease;
+}
+
+.payment-card:hover {
+  box-shadow: 0 20px 45px rgba(0, 255, 136, 0.15);
 }
 
 .payment-card h2 {
   text-align: center;
   margin-bottom: 30px;
   font-size: 2rem;
+  font-weight: 700;
+  color: #00ff88;
   letter-spacing: 1px;
 }
+
 
 .section {
   margin-bottom: 30px;
@@ -40,24 +47,33 @@ html,body {
 .section h4 {
   margin-bottom: 15px;
   font-size: 1.2rem;
-  color: #e0f7fa;
+  color: #a0ffcc;
+  font-weight: 600;
 }
 
 .payment-card input {
   width: 100%;
-  padding: 12px 24px;
+  padding: 14px 24px;
   margin-bottom: 15px;
-  border-radius: 20px;
+  border-radius: 18px;
   border: none;
   outline: none;
-  background: rgba(255, 255, 255, 0.2);
+  background: #0b0f14;
   color: #fff;
   font-size: 1rem;
+  border: 1px solid #1f2a36;
+  transition: 0.3s;
 }
 
 .payment-card input::placeholder {
-  color: rgba(255, 255, 255, 0.8);
+  color: #a0a0a0;
 }
+
+.payment-card input:focus {
+  border-color: #00ff88;
+  box-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+}
+
 
 .summary-row {
   display: flex;
@@ -69,66 +85,63 @@ html,body {
 .summary-row.total {
   margin-top: 10px;
   padding-top: 10px;
-  border-top: 1px solid rgba(255, 255, 255, 0.3);
-  font-weight: 600;
+  border-top: 1px solid #1f2a36;
+  font-weight: 700;
   font-size: 1.2rem;
+  color: #00ff88;
 }
 
 .pay-btn {
   width: 100%;
   margin-top: 20px;
-  padding: 15px;
+  padding: 16px;
   border-radius: 30px;
   border: none;
   cursor: pointer;
-  background: linear-gradient(180deg, #33808a, #0a6d78);
-  color: #fff;
+  background: #00ff88;
+  color: #000;
   font-size: 1.2rem;
-  font-weight: 500;
+  font-weight: 700;
   transition: 0.3s ease;
 }
 
 .pay-btn:hover {
- background: linear-gradient(180deg, #1f6f78, #0d6069);
-  transform: translateY(-2px);
-  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 255, 136, 0.4);
 }
 
 .secure-text {
   margin-top: 15px;
   text-align: center;
   font-size: 1rem;
+  color: #a0a0a0;
 }
 
 .payment-success {
-  background: #e6fffa;
-  color: #065f46;
+  background: #065f46;
+  color: #e6fffa;
   padding: 15px;
   border-radius: 10px;
   margin-bottom: 15px;
-  font-weight: 500;
+  font-weight: 600;
+  text-align: center;
 }
 
 .payment-failed {
-  background: #fee2e2;
-  color: #7f1d1d;
+  background: #7f1d1d;
+  color: #fee2e2;
   padding: 15px;
   border-radius: 10px;
   margin-bottom: 15px;
-  font-weight: 500;
+  font-weight: 600;
+  text-align: center;
 }
 
-
 @media (max-width: 768px) {
-
-  .payment-page {
-    padding: 30px 20px;
-  }
-
   .payment-card {
     max-width: 420px;
     padding: 35px 20px;
-    border-radius: 26px;
+    border-radius: 18px;
   }
 
   .payment-card h2 {
@@ -140,7 +153,7 @@ html,body {
   }
 
   .payment-card input {
-    padding: 11px 20px;
+    padding: 12px 20px;
     font-size: 0.95rem;
   }
 
@@ -162,25 +175,15 @@ html,body {
   }
 }
 
-
 @media (max-width: 480px) {
-
-  .payment-page {
-    padding: 20px 14px;
-  }
-
   .payment-card {
     max-width: 100%;
     padding: 28px 16px;
-    border-radius: 22px;
+    border-radius: 18px;
   }
 
   .payment-card h2 {
     font-size: 1.5rem;
-    margin-bottom: 24px;
-  }
-
-  .section {
     margin-bottom: 24px;
   }
 
@@ -191,7 +194,6 @@ html,body {
   .payment-card input {
     padding: 10px 16px;
     font-size: 0.9rem;
-    border-radius: 18px;
   }
 
   .summary-row {
@@ -213,9 +215,7 @@ html,body {
   }
 }
 
-
 @media (max-width: 360px) {
-
   .payment-card {
     padding: 22px 14px;
   }
@@ -236,5 +236,4 @@ html,body {
   .secure-text {
     font-size: 0.85rem;
   }
-  
 }

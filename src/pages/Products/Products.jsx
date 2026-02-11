@@ -1,4 +1,4 @@
-import electronicsData from "../../data/electronicsData";
+import Data from "../../data/Data";
 import ProductCard from "../../components/products/ProductCard";
 import { useState } from "react";
 import "../../styles/products.css";
@@ -8,23 +8,21 @@ const Products = () => {
   const [category, setCategory] = useState("All Products");
 
   const filteredProducts =
-    category === "All Products" ? electronicsData : electronicsData.filter((p) => p.category === category);
+    category === "All Products" ? Data : Data.filter((p) => p.category === category);
 
   return (
 
     <div className="products-page">
 
-      <h2>Explore Our Products</h2>
+      <h2>Explore Our Collection</h2>
 
       <select onChange={(e) => setCategory(e.target.value)}>
 
         <option>All Products</option>
-        <option>Mobile</option>
-        <option>Laptop</option>
-        <option>Television</option>
-        <option>Headphones</option>
-        <option>Earbuds</option>
-        <option>Speaker</option>  
+        <option>T-Shirt</option>
+        <option>Pants</option>
+        <option>Smartwatch</option>
+        <option>Shoes</option>
 
       </select>
 
@@ -40,6 +38,7 @@ const Products = () => {
     </div>
     
   );
+  
 };
 
 export default Products;
